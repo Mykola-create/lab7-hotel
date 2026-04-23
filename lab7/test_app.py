@@ -1,5 +1,7 @@
 import unittest
 from app import find_available_rooms
+
+
 class TestFindAvailableRooms(unittest.TestCase):
     def test_basic_case(self):
         bookings = [

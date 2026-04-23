@@ -14,7 +14,10 @@ def find_available_rooms(bookings, check_in, check_out):
     busy_rooms = set()
 
     for booking in bookings:
-        if not (booking["check_out"] <= check_in or booking["check_in"] >= check_out):
+        if not (
+            booking["check_out"] <= check_in
+            or booking["check_in"] >= check_out
+        ):
             busy_rooms.add(booking["room"])
 
     return sorted(list(all_rooms - busy_rooms))
