@@ -22,3 +22,6 @@ jobs:
         run: flake8 app.py test_app.py
       - name: Запустити тести
         run: python -m unittest test_app.py
+defaults:
+  run:
+    working-directory: ./lab7/
